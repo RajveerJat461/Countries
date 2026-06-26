@@ -3,12 +3,13 @@ fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json
   .then(data => {
           const countriescontainer=document.querySelector('.countries-container');
           countriescontainer.innerHTML="";
-    data. slice(0,4).forEach(country => {
-      console.log(country);
+    data. slice(0,50).forEach(country => {
+      //console.log(country);
       
 
 const countrycard= document.createElement('a')
 countrycard.classList.add('country-card');
+countrycard.href=`country.html`
 const cardHtml=`
  <img src="https://flagcdn.com/${country.cca2.toLowerCase()}.svg" alt="flag">
   <div class="card-text">
