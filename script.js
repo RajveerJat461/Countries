@@ -1,0 +1,31 @@
+fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json")
+  .then(res => res.json())
+  .then(data => {
+          const countriescontainer=document.querySelector('.countries-container');
+          countriescontainer.innerHTML="";
+    data. slice(0,4).forEach(country => {
+      console.log(country);
+      
+
+const countrycard= document.createElement('a')
+countrycard.classList.add('country-card');
+const cardHtml=`
+ <img src="https://flagcdn.com/${country.cca2.toLowerCase()}.svg" alt="flag">
+  <div class="card-text">
+                 <h3 class="card-title">${country.name.common}</h3>
+                
+                <p><b>Population: </b>81,770,900</p>
+                <p><b>Region: </b>${country.region}</p>
+                <p><b>Capital: </b>${country.capital[0]  ? country.capital[0] : "N/A"}</p>
+   </div>
+`
+countrycard.innerHTML=cardHtml;
+countriescontainer.append(countrycard);
+      
+    });
+  })
+  .catch(err => console.error("❌ Error:", err));
+
+
+
+
