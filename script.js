@@ -9,7 +9,7 @@ fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json
 
 const countrycard= document.createElement('a')
 countrycard.classList.add('country-card');
-countrycard.href=`country.html`
+countrycard.href = `country.html?code=${country.cca2}`;
 const cardHtml=`
  <img src="https://flagcdn.com/${country.cca2.toLowerCase()}.svg" alt="flag">
   <div class="card-text">
