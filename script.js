@@ -24,7 +24,26 @@ fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json
 
   })
 
-    let allCoutriesData;
+  let allCountriesData;
+
+fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json")
+  .then(res => res.json())
+  .then(data => {
+    allCountriesData = data;
+    renderCountries(data);
+  })
+  .catch(err => console.error("❌ Error:", err));
+
+
+  const searchInput= document.querySelector('.search-container');
+  searchInput.addEventListener('input',(e)=>{
+    console.log(e.target.value);
+
+      const filterCountries= allCountriesData.filter((country)=> country.name.common.toLowerCase().includes(e.target.value.toLowerCase()))
+      renderCountries(filterCountries)
+  })
+  
+
 
   function renderCountries(data){
           const countriescontainer=document.querySelector('.countries-container');

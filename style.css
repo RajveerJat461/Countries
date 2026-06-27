@@ -109,6 +109,7 @@ a{
     border: 0;
     outline: none;
     padding: 16px;
+    width: 80%;
 
 }
 .search-container input::placeholder{
