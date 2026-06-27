@@ -28,5 +28,8 @@ countriescontainer.append(countrycard);
   .catch(err => console.error("❌ Error:", err));
 
 
+  const filterByRegion=document.querySelector('.filter-by-region');
+  filterByRegion
+
 
 

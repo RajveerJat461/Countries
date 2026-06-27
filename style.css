@@ -69,4 +69,46 @@ a{
     .countries-container{
         justify-content: center;
     }
+    .search-filter-container{
+        flex-direction: column;
+        select{
+    margin-left: 55px;
+  margin-top: 25px;
+        }
+    }
+}
+.search-filter-container{
+    margin-top: 16px;
+    margin-bottom: 41px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.filter-by-region{
+    width: 200px;
+    padding:  12px;
+    border: none;
+    outline: none;
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+
+}
+.search-container{
+    box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    border-radius: 4px;
+    padding-left:  26px;
+    overflow: hidden;
+    color: #999;
+    margin-left: 60px;
+}
+.search-container input{
+    border: 0;
+    outline: none;
+    padding: 16px;
+
+}
+.search-container input::placeholder{
+    color: #999;
 }
