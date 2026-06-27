@@ -1,9 +1,35 @@
 fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json")
   .then(res => res.json())
   .then(data => {
+    renderCountries(data);
+    
+  })
+  .catch(err => console.error("❌ Error:", err));
+
+
+  const filterByRegion=document.querySelector('.filter-by-region');
+
+  filterByRegion.addEventListener('change',(e)=>{
+    fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json")
+  .then(res => res.json())
+  .then(data => {
           const countriescontainer=document.querySelector('.countries-container');
           countriescontainer.innerHTML="";
-    data. slice(0,50).forEach(country => {
+          const filtered= data.filter(c => c.region === filterByRegion.value);
+          renderCountries(filtered)
+    
+  })
+  .catch(err => console.error("❌ Error:", err));
+    
+
+  })
+
+    let allCoutriesData;
+
+  function renderCountries(data){
+          const countriescontainer=document.querySelector('.countries-container');
+          countriescontainer.innerHTML="";
+    data.forEach(country => {
       //console.log(country);
       
 
@@ -24,12 +50,7 @@ countrycard.innerHTML=cardHtml;
 countriescontainer.append(countrycard);
       
     });
-  })
-  .catch(err => console.error("❌ Error:", err));
-
-
-  const filterByRegion=document.querySelector('.filter-by-region');
-  filterByRegion
+  }
 
 
 

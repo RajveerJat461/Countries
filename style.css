@@ -78,6 +78,8 @@ a{
     }
 }
 .search-filter-container{
+    max-width: 1200px;
+    margin-inline: auto;
     margin-top: 16px;
     margin-bottom: 41px;
     display: flex;
