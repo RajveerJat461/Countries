@@ -46,7 +46,7 @@ body {
 }
 .text1-text2 {
     display: flex;
-    gap: 180px;
+    gap: 60px;
 }
 .text1, .text2 {
     display: flex;
@@ -55,7 +55,7 @@ body {
 }
 .text1 p, .text2 p {
     margin: 0;
-    font-size: 18px;
+    font-size: 16px;
 }
 .border-countries {
     display: flex;
@@ -77,4 +77,62 @@ body {
     cursor: pointer;
     font-family: Nunito, sans-serif;
     font-size: 13px;
+}
+.back-button {
+    padding: 6px 24px;
+    margin-left: 42px;
+    box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    text-decoration: none;
+    color: black;
+}
+main {
+    margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+    .countries-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 30px;
+        padding-inline: 16px;
+        margin-top: 30px;
+        justify-items: center;
+        text-align: center;
+    }
+    .countries-container > img {
+        grid-row: auto;
+        height: 200px;
+        width: 80%;
+    }
+    .text1-text2 {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    .border-countries {
+        justify-content: center;
+    }
+    .card-text h1 {
+        font-size: 22px;
+    }
+    .back-button {
+        margin-left: 16px;
+    }
+    main {
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .countries-container > img {
+        height: 160px;
+        width: 90%;
+    }
+    .text1 p, .text2 p {
+        font-size: 14px;
+    }
+    #title {
+        font-size: 16px;
+    }
 }
