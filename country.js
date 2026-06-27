@@ -44,7 +44,9 @@ fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json
 
     if (country.borders && country.borders.length > 0) {
       country.borders.forEach(border => {
-        borderbuttons.innerHTML += `<button>${border}</button>`;
+        const bordercountry= data.find(c=> c.cca3==border)
+        const bordercode= bordercountry ? bordercountry.cca2 : border;
+        borderbuttons.innerHTML += `<a href=country.html?code=${bordercode} >${bordercountry.name.common}</a>`;
       });
     } else {
       borderbuttons.innerHTML = 'None';

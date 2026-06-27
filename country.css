@@ -69,7 +69,7 @@ body {
     gap: 10px;
     flex-wrap: wrap;
 }
-.border-buttons button {
+.border-buttons a {
     padding: 4px 18px;
     border: none;
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
@@ -77,6 +77,8 @@ body {
     cursor: pointer;
     font-family: Nunito, sans-serif;
     font-size: 13px;
+    text-decoration: none;
+    color: black;
 }
 .back-button {
     padding: 6px 24px;
