@@ -42,6 +42,14 @@ fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json
       const filterCountries= allCountriesData.filter((country)=> country.name.common.toLowerCase().includes(e.target.value.toLowerCase()))
       renderCountries(filterCountries)
   })
+
+
+
+  const themechanger=document.querySelector(".theme-changer")
+    
+  themechanger.addEventListener('click',()=>{
+    document.body.classList.toggle('dark')
+  })
   
 
 

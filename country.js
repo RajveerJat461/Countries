@@ -55,3 +55,8 @@ fetch("https://raw.githubusercontent.com/mledoze/countries/master/countries.json
     bordercontries.append(borderbuttons);
   })
   .catch(err => console.error("❌ Error:", err));
+  const themeChanger= document.querySelector('.theme-changer');
+
+      themeChanger.addEventListener('click',()=>{
+        document.body.classList.toggle('dark')
+      })
